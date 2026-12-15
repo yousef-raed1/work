@@ -42,7 +42,7 @@ import Indexdash from "./dashboard/pages-dash/Indexdash";
 import Homeproject from "./dashboard/pages-dash/Homeproject";
 import Worksdash from "./dashboard/pages-dash/Worksdash";
 import Servicesdash from "./dashboard/pages-dash/Servicesdash";
-import Whyus from "./dashboard/pages-dash/whyus.jsx";
+import Whyus from "./dashboard/pages-dash/Whyus.jsx";
 import AddHeaderHome from "./dashboard/pages-dash/AddHeaderHome.jsx";
 
 const Home = lazy(() => import("./pages/index/Home"));
